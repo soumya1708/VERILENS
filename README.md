@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VeriLens
 
 An AI-assisted digital trust assistant for reviewing suspicious messages, URLs, and screenshots. VeriLens surfaces observable signals, supporting evidence, uncertainty, and safer next steps; it does not claim to prove truth or image authenticity.
@@ -48,3 +49,7 @@ See `backend/.env.example`. Keys are optional for local development. Without ext
 - OCR extracts text; it does not establish whether an image is authentic.
 - AI-generated explanations are interpretations, not verified facts.
 - Do not upload private, financial, or sensitive information during testing.
+=======
+# VERILENS
+VERILENS is an AI-powered digital trust assistant that analyzes suspicious messages, URLs, and screenshots to identify misinformation, scams, and potential manipulation. It provides evidence-backed risk assessments, transparent confidence scores, and actionable safety recommendations.
+>>>>>>> 0af190d0ced7403c82f04565546abd6a41ff570e
