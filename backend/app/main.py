@@ -48,11 +48,13 @@ async def analyze_image_endpoint(file: UploadFile = File(...)):
     data = await file.read()
     if len(data) > 5 * 1024 * 1024:
         raise HTTPException(status_code=413, detail="Image must be 5 MB or smaller.")
-    extracted = extract_text_from_image(data)
+    try:
+        extracted = extract_text_from_image(data)
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
     if not extracted.strip():
         raise HTTPException(status_code=422, detail="No readable text was found in this image.")
     report = await analyze_text(extracted)
     report["input_type"] = "screenshot_ocr"
     report["ocr_text"] = extracted
-    report["limitations"].append("OCR extracts readable text; it does not prove that the image itself is authentic.")
     return report
