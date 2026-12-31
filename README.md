@@ -3,6 +3,11 @@
 
 An AI-assisted digital trust assistant for reviewing suspicious messages, URLs, and screenshots. VeriLens surfaces observable signals, supporting evidence, uncertainty, and safer next steps; it does not claim to prove truth or image authenticity.
 
+
+# Project Presentation
+https://github.com/soumya1708/VERILENS/blob/main/Verilens%20ppt%20(Team%20Alpha).pdf
+
+
 ## Stack
 - Frontend: React + Vite + Tailwind CSS
 - Backend: Python + FastAPI
